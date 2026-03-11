@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "test-mcp-server": {
+      "type": "http",
+      "url": "http://localhost:8181/mcp",
+      "headers": {
+        "X-API-Key": "your-api-key-here",
+        "X-Client-ID": "client-123",
+        "X-Request-Source": "mcp-client",
+        "X-Custom-Token": "custom-token-value"
+      }
+    }
+  }
+}
+
